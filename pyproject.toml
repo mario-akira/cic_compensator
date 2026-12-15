@@ -1,5 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cic_compensator"
+version = "0.2.0"
+description = "Design, simulate and export (Verilog / txt) FIR compensators for CIC decimators"
+readme = "README.md"
+requires-python = ">=3.8"
 dependencies = [
     "numpy>=1.20.0",
-    "scipy>=1.7.0",
+    "scipy>=1.14.0",
     "matplotlib>=3.4.0",
 ]
+
+[tool.setuptools]
+packages = ["cic_compensator"]
